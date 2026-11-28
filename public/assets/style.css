@@ -194,3 +194,7 @@ a.card:hover{border-color:rgba(226,172,144,.6);transform:translateY(-2px);color:
 .why-item b{color:var(--head);font-size:17px;font-weight:600}
 .why-item small{color:var(--muted);font-size:14px;line-height:1.6}
 @media (max-width:720px){.intro{gap:24px;margin-bottom:40px}.intro-txt{font-size:16px}}
+
+/* Altbilgi logosu: oranı koru */
+.footer .col img{align-self:flex-start;width:auto!important;height:52px;object-fit:contain}
+.brand img{width:auto;object-fit:contain}
