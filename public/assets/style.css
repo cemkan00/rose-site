@@ -182,3 +182,15 @@ a.card:hover{border-color:rgba(226,172,144,.6);transform:translateY(-2px);color:
   .btns .btn{width:100%}
   .footer .bottom a{margin:0 16px 0 0}
 }
+
+/* Hizmet sayfası giriş ve "neden biz" */
+.intro{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start;margin-bottom:64px}
+.intro>div:first-child{flex:1 1 380px;display:flex;flex-direction:column;gap:16px}
+.intro h2{font-size:clamp(34px,4vw,52px)}
+.intro-txt{flex:1 1 460px;display:flex;flex-direction:column;gap:18px;color:#D8CCC5;font-size:17px;line-height:1.75}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:rgba(226,172,144,.2);border:1px solid rgba(226,172,144,.2)}
+.why-item{background:var(--bg);padding:30px 28px;display:flex;flex-direction:column;gap:10px}
+.why-item .dot{width:10px;height:10px;transform:rotate(45deg);background:var(--gold)}
+.why-item b{color:var(--head);font-size:17px;font-weight:600}
+.why-item small{color:var(--muted);font-size:14px;line-height:1.6}
+@media (max-width:720px){.intro{gap:24px;margin-bottom:40px}.intro-txt{font-size:16px}}
